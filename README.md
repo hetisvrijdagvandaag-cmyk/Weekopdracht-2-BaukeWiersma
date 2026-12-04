@@ -899,4 +899,23 @@ nieuwe pagina mooi
 mooie lijst bij contacct pagina
 
 </details>
+
+<details>
+<summary>04-12-2026 10:09:50 (UTC+01:00) | Run | hetisvrijdagvandaag-cmyk | 2 gewijzigde bestanden (+2/−3)</summary>
+
+- **Uitgevoerd door:** hetisvrijdagvandaag-cmyk
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [06648dc4a4bf456a2f87e1abce55952839e4c34c](https://github.com/hetisvrijdagvandaag-cmyk/Weekopdracht-2-BaukeWiersma/commit/06648dc4a4bf456a2f87e1abce55952839e4c34c)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| Planning.html | Aangepast | 0 | 2 |
+| style.css | Aangepast | 2 | 1 |
+
+**Verwachting voor Run**
+
+Ander lettertype en achtgrond kleur als het goed is (met css)
+
+</details>
 <!-- arhc-weblab:log:end -->
