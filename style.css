@@ -17,3 +17,13 @@ h2{
          margin-right: 10px;
         margin-left: 10px;
     }
+
+.start {
+  text-align: Center;
+  font-size: 50px;
+}
+
+.contact {
+  text-align: Left;
+  font-size: 50px;
+}
