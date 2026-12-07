@@ -3,7 +3,7 @@
 body {
   font-family: garamond;
   margin: 2rem;
-  background-color: rgba(255, 106, 0, 0.385)
+  background-color: rbg(90, 17, 4); /* achtergrondkleur */
 }
   nav ul li {
         list-style-type: none;
@@ -13,9 +13,9 @@ body {
     }
 
   nav ul {
-    background-color: tomato; /* achtergrondkleur */
+    background-color: rgb(90, 17, 4); /* achtergrondkleur */
     border-style: solid;
-    border-color: MediumVioletRed;
+    border-color: #ef5b04;
     border-width: 2px;
     padding: 10px;
     border-radius: 10px;
